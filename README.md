@@ -22,3 +22,5 @@ A collaborative, menu-driven C++ banking application built using object-oriented
 4. Transfer funds between accounts
 5. Print a formatted list of all active accounts
 6. Save and exit the transaction
+
+- **Documentation:** View the full system design and pseudocode in [`docs/Design-Document.pdf`](./docs/Design-Document.pdf).
